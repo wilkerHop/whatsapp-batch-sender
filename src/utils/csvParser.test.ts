@@ -8,8 +8,8 @@ describe('parseCSV', () => {
 
     const result = await parseCSV(file);
     expect(result).toHaveLength(2);
-    expect(result[0]).toEqual({ name: 'John Doe', phone: '1234567890', name: 'John Doe', phone: '1234567890' });
-    expect(result[1]).toEqual({ name: 'Jane Doe', phone: '0987654321', name: 'Jane Doe', phone: '0987654321' });
+    expect(result[0]).toEqual({ name: 'John Doe', phone: '1234567890' });
+    expect(result[1]).toEqual({ name: 'Jane Doe', phone: '0987654321' });
   });
 
   it('should handle different column names case-insensitively', async () => {
